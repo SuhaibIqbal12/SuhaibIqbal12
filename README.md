@@ -18,11 +18,11 @@ I care about understanding how a system works, writing clearer code, and turning
 
 | Project | What it explores | Core technologies |
 | --- | --- | --- |
-| [AI Tutor Platform](https://github.com/SuhaibIqbal12/ai-tutor-platform) | Tutoring, coding practice, quizzes, study planning, and document-based learning | TypeScript, Next.js, Express, Prisma, PostgreSQL |
-| [Vision Reality](https://github.com/SuhaibIqbal12/Vision-Reality) | Webcam effects, hand gestures, YOLO detection, and marker-based AR | Python, OpenCV, MediaPipe, PyTorch |
-| [TomatoGuard](https://github.com/SuhaibIqbal12/tomato-disease-detector) | Image upload, prediction history, and an optional leaf-classification model workflow | Node.js, Express, MongoDB, EJS |
+| [AI Tutor Platform](https://github.com/SuhaibIqbal12/ai-tutor-platform) | AI-assisted tutoring, coding practice, quizzes, study planning, and document-based learning | TypeScript, Next.js, Express, Prisma, PostgreSQL |
+| [SmartClaimAI — Insurance AI Agent](https://github.com/SuhaibIqbal12/SmartClaimAI) | Voice and camera-assisted claim intake, mock policy checks, incident sketches, and downloadable claim packets | Python, FastAPI, Google ADK, Gemini, WebSockets |
+| [ResuTruth](https://github.com/SuhaibIqbal12/ResuTruth) | Evidence-grounded resume analysis, job-description matching, recruiter view, and three feedback tones | Next.js, TypeScript, FastAPI, Supabase, Groq |
 
-These are development and educational projects. Each README explains setup, current behavior, and limitations. TomatoGuard includes simulation mode; trained model weights are not bundled.
+These are development projects. Each repository documents its setup, current behavior, and limitations. SmartClaimAI uses mock policy records, and ResuTruth is a release candidate rather than a production-ready service.
 
 ## Tools I work with
 
