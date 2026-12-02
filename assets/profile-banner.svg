@@ -1,21 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="title"><title id="title">The Proof Lab — Mohammed Suhaib Iqbal, AI and backend engineering</title>
-<defs><radialGradient id="glow" cx="80%" cy="50%" r="60%"><stop stop-color="#491424"/><stop offset="1" stop-color="#110f12"/></radialGradient><linearGradient id="silk"><stop stop-color="#89102c"/><stop offset=".45" stop-color="#ff4864"/><stop offset=".6" stop-color="#ffc3c2"/><stop offset="1" stop-color="#ad1536"/></linearGradient></defs>
-<rect width="1200" height="300" rx="18" fill="url(#glow)"/>
-<g transform="translate(978 123)"><path d="M0 0 Q8 90 2 180" fill="none" stroke="url(#silk)" stroke-width="5"/>
-<path transform="rotate(0) scale(1 1)" d="M0 0 C-20 -25 -15 -63 26 -77 C9 -58 -10 -37 0 0Z" fill="url(#silk)"/>
-<path transform="rotate(22.5) scale(1.09 1)" d="M0 0 C-20 -25 -15 -63 26 -77 C9 -58 -10 -37 0 0Z" fill="url(#silk)"/>
-<path transform="rotate(45) scale(1.18 1)" d="M0 0 C-20 -25 -15 -63 26 -77 C9 -58 -10 -37 0 0Z" fill="url(#silk)"/>
-<path transform="rotate(67.5) scale(1 1)" d="M0 0 C-20 -25 -15 -63 26 -77 C9 -58 -10 -37 0 0Z" fill="url(#silk)"/>
-<path transform="rotate(90) scale(1.09 1)" d="M0 0 C-20 -25 -15 -63 26 -77 C9 -58 -10 -37 0 0Z" fill="url(#silk)"/>
-<path transform="rotate(112.5) scale(1.18 1)" d="M0 0 C-20 -25 -15 -63 26 -77 C9 -58 -10 -37 0 0Z" fill="url(#silk)"/>
-<path transform="rotate(135) scale(1 1)" d="M0 0 C-20 -25 -15 -63 26 -77 C9 -58 -10 -37 0 0Z" fill="url(#silk)"/>
-<path transform="rotate(157.5) scale(1.09 1)" d="M0 0 C-20 -25 -15 -63 26 -77 C9 -58 -10 -37 0 0Z" fill="url(#silk)"/>
-<path transform="rotate(180) scale(1.18 1)" d="M0 0 C-20 -25 -15 -63 26 -77 C9 -58 -10 -37 0 0Z" fill="url(#silk)"/>
-<path transform="rotate(202.5) scale(1 1)" d="M0 0 C-20 -25 -15 -63 26 -77 C9 -58 -10 -37 0 0Z" fill="url(#silk)"/>
-<path transform="rotate(225) scale(1.09 1)" d="M0 0 C-20 -25 -15 -63 26 -77 C9 -58 -10 -37 0 0Z" fill="url(#silk)"/>
-<path transform="rotate(247.5) scale(1.18 1)" d="M0 0 C-20 -25 -15 -63 26 -77 C9 -58 -10 -37 0 0Z" fill="url(#silk)"/>
-<path transform="rotate(270) scale(1 1)" d="M0 0 C-20 -25 -15 -63 26 -77 C9 -58 -10 -37 0 0Z" fill="url(#silk)"/>
-<path transform="rotate(292.5) scale(1.09 1)" d="M0 0 C-20 -25 -15 -63 26 -77 C9 -58 -10 -37 0 0Z" fill="url(#silk)"/>
-<path transform="rotate(315) scale(1.18 1)" d="M0 0 C-20 -25 -15 -63 26 -77 C9 -58 -10 -37 0 0Z" fill="url(#silk)"/>
-<path transform="rotate(337.5) scale(1 1)" d="M0 0 C-20 -25 -15 -63 26 -77 C9 -58 -10 -37 0 0Z" fill="url(#silk)"/>
-</g><g font-family="Arial,sans-serif"><text x="58" y="65" fill="#ff8292" font-size="20" letter-spacing="4">THE PROOF LAB</text><text x="54" y="158" fill="#f3eddc" font-family="Georgia,serif" font-size="65">Mohammed Suhaib Iqbal</text><text x="58" y="224" fill="#dfcfc9" font-size="27">Applied AI &amp; backend engineering</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title"><title id="title">The Proof Lab — Mohammed Suhaib Iqbal, AI and backend engineering</title><defs><radialGradient id="bg" cx="82%" cy="47%" r="62%"><stop stop-color="#511727"/><stop offset=".55" stop-color="#201116"/><stop offset="1" stop-color="#110f12"/></radialGradient><linearGradient id="petal" x2=".82" y2=".55"><stop stop-color="#850e28"/><stop offset=".34" stop-color="#e62e50"/><stop offset=".54" stop-color="#ffbabb"/><stop offset=".69" stop-color="#f13a59"/><stop offset="1" stop-color="#970a29"/></linearGradient></defs><rect width="1200" height="320" rx="16" fill="url(#bg)"/><g transform="translate(965 145)"><path d="M0 0L-2 175" stroke="#db344d" stroke-width="5"/><path d="M0 0 Q-56.1 -38 -85 12" fill="none" stroke="#ef5a72" stroke-width="1.3"/><ellipse cx="-85" cy="12" rx="2" ry="4" fill="#ff8b98"/>
+<path d="M0 0 Q-61.38 -38 -93 31" fill="none" stroke="#ef5a72" stroke-width="1.3"/><ellipse cx="-93" cy="31" rx="2" ry="4" fill="#ff8b98"/>
+<path d="M0 0 Q-66.66 -38 -101 50" fill="none" stroke="#ef5a72" stroke-width="1.3"/><ellipse cx="-101" cy="50" rx="2" ry="4" fill="#ff8b98"/>
+<path d="M0 0 Q-71.94 -38 -109 19" fill="none" stroke="#ef5a72" stroke-width="1.3"/><ellipse cx="-109" cy="19" rx="2" ry="4" fill="#ff8b98"/>
+<path d="M0 0 Q-77.22 -38 -117 38" fill="none" stroke="#ef5a72" stroke-width="1.3"/><ellipse cx="-117" cy="38" rx="2" ry="4" fill="#ff8b98"/>
+<path d="M0 0 Q-82.5 -38 -125 57" fill="none" stroke="#ef5a72" stroke-width="1.3"/><ellipse cx="-125" cy="57" rx="2" ry="4" fill="#ff8b98"/>
+<path d="M0 0 Q-87.78 -38 -133 26" fill="none" stroke="#ef5a72" stroke-width="1.3"/><ellipse cx="-133" cy="26" rx="2" ry="4" fill="#ff8b98"/>
+<path d="M0 0 Q-93.06 -38 -141 45" fill="none" stroke="#ef5a72" stroke-width="1.3"/><ellipse cx="-141" cy="45" rx="2" ry="4" fill="#ff8b98"/>
+<path d="M0 0 Q-98.34 -38 -149 14" fill="none" stroke="#ef5a72" stroke-width="1.3"/><ellipse cx="-149" cy="14" rx="2" ry="4" fill="#ff8b98"/>
+<path d="M0 0 Q56.1 -38 85 33" fill="none" stroke="#ef5a72" stroke-width="1.3"/><ellipse cx="85" cy="33" rx="2" ry="4" fill="#ff8b98"/>
+<path d="M0 0 Q61.38 -38 93 52" fill="none" stroke="#ef5a72" stroke-width="1.3"/><ellipse cx="93" cy="52" rx="2" ry="4" fill="#ff8b98"/>
+<path d="M0 0 Q66.66 -38 101 21" fill="none" stroke="#ef5a72" stroke-width="1.3"/><ellipse cx="101" cy="21" rx="2" ry="4" fill="#ff8b98"/>
+<path d="M0 0 Q71.94 -38 109 40" fill="none" stroke="#ef5a72" stroke-width="1.3"/><ellipse cx="109" cy="40" rx="2" ry="4" fill="#ff8b98"/>
+<path d="M0 0 Q77.22 -38 117 59" fill="none" stroke="#ef5a72" stroke-width="1.3"/><ellipse cx="117" cy="59" rx="2" ry="4" fill="#ff8b98"/>
+<path d="M0 0 Q82.5 -38 125 28" fill="none" stroke="#ef5a72" stroke-width="1.3"/><ellipse cx="125" cy="28" rx="2" ry="4" fill="#ff8b98"/>
+<path d="M0 0 Q87.78 -38 133 47" fill="none" stroke="#ef5a72" stroke-width="1.3"/><ellipse cx="133" cy="47" rx="2" ry="4" fill="#ff8b98"/>
+<path d="M0 0 Q93.06 -38 141 16" fill="none" stroke="#ef5a72" stroke-width="1.3"/><ellipse cx="141" cy="16" rx="2" ry="4" fill="#ff8b98"/>
+<path d="M0 0 Q98.34 -38 149 35" fill="none" stroke="#ef5a72" stroke-width="1.3"/><ellipse cx="149" cy="35" rx="2" ry="4" fill="#ff8b98"/><path d="M0 0 C35 -30 86.8 -135 62 -82 Q52.699999999999996 -76 53.32 -90 C71.3 -124 28 -18 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C-25.80878004394359 -21.89444183338619 -78.4586913335885 10 -56.041922381134654 63 Q-47.63563402396446 69 -48.1960532477758 55 C-64.44821073830485 21 -20.64702403515487 -9.218978652835037 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C3.062464420380624 -41.95397530603009 11.024871913370246 -23 7.874908509550176 30 Q6.693672233117649 36 6.772421318213151 22 C9.056144785982701 -12 2.449971536304499 -30.95013991486593 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C21.29229600862893 -20.47598563381017 88.57595139589635 -135 63.26853671135454 -82 Q53.77825620465136 -76 54.41094157176491 -90 C72.75881721805771 -124 17.033836806903146 -7.682317769961015 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C-34.46407495279445 -32.091921374675756 -85.47090588293021 10 -61.05064705923587 63 Q-51.89305000035049 69 -52.50355647094285 55 C-70.20824411812124 21 -27.571259962235555 -20.266248155898737 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C29.534888555637224 -36.43887501600522 89.78606120913716 -23 64.1329008636694 30 Q54.51296573411899 36 55.15429474275569 22 C73.7528359932198 -12 23.62791084450978 -24.975447934005654 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C-9.093607467481394 -18.412106681408666 -32.73698688293302 -135 -23.38356205923787 -82 Q-19.87602775035219 -76 -20.10986337094457 -90 C-26.89109636812355 -124 -7.274885973985116 -5.446448904859386 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C-16.12375055939769 -40.65080440297805 -67.07480232709437 10 -47.9105730907817 63 Q-40.72398712716445 69 -41.20309285807227 55 C-55.09715905439896 21 -12.899000447518151 -29.538371436559558 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C32.872712134390476 -25.880220854161255 81.52432609328838 -23 58.23166149520599 30 Q49.496912270925094 36 50.07922888587715 22 C66.96641071948689 -12 26.298169707512383 -13.53690592534136 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C-32.35651212199421 -25.42499410014068 -98.36379685086239 -135 -70.25985489347313 -82 Q-59.72087665945216 -76 -60.42347520838689 -90 C-80.79883312749409 -124 -25.885209697595368 -13.043743608485734 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C14.846265256794894 -40.86694034407949 53.446554924461616 10 38.176110660329726 63 Q32.44969406128027 69 32.83145516788356 55 C43.902527259379184 21 11.877012205435916 -29.77251870608611 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C10.461426722756507 -18.548578866087638 43.51953516666706 -23 31.085382261905046 30 Q26.42257492261929 36 26.73342874523834 22 C35.7481896011908 -12 8.369141378205205 -5.5942937715949395 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C-30.274645898706662 -36.021471612246856 -75.08112182879252 -135 -53.629372734851806 -82 Q-45.58496682462403 -76 -46.121260551972554 -90 C-61.67377864507957 -124 -24.21971671896533 -24.523260913267425 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C34.187240529129134 -32.57103048355065 103.92921120855256 10 74.23515086325183 63 Q63.09987823376405 69 63.842229742396576 55 C85.3704234927396 21 27.34979242330331 -20.78528302384654 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C-20.144266737047012 -20.1868049456827 -72.51936025336924 -23 -51.79954303812089 30 Q-44.02961158240275 36 -44.54760701278396 22 C-59.56947449383902 -12 -16.11541338963761 -7.369038691156257 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C-4.4787291369591635 -41.90134624131739 -18.63151320975012 -135 -13.308223721250087 -82 Q-11.311990163062573 -76 -11.445072400275075 -90 C-15.3044572794376 -124 -3.582983309567331 -30.893125094760506 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C26.74944017545731 -22.261239204661592 66.33861163513413 10 47.38472259652438 63 Q40.27701420704572 69 40.75086143301096 55 C54.49243098600303 21 21.39955214036585 -9.616342471716726 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C-34.97100902229825 -29.511680911801623 -106.31186742778667 -23 -75.93704816270477 30 Q-64.54649093829906 36 -65.3058614199261 22 C-87.32760538711048 -12 -27.976807217838598 -17.470987654451758 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C24.825364382900474 -38.45892764897104 89.37131177844171 -135 63.83665127031551 -82 Q54.26115357976818 -76 54.899520092471334 -90 C73.41214896086282 -124 19.86029150632038 -27.163838286385293 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C-1.641126341646509 -18.013198911059746 -6.827085581249477 10 -4.876489700892484 63 Q-4.145016245758611 69 -4.193781142767536 55 C-5.607963156026356 21 -1.3129010733172073 -5.0142988203147265 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C-22.40505188142199 -39.219055935884 -55.56452866592653 -23 -39.68894904709038 30 Q-33.73560669002683 36 -34.132496180497725 22 C-45.64229140415394 -12 -17.92404150513759 -27.987310597207667 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C34.68381524911874 -28.390653268252116 105.43879835732096 -135 75.3134273980864 -82 Q64.01641328837344 -76 64.7695475623543 -90 C86.61044150779935 -124 27.747052199294988 -16.256541040606457 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C-28.74620290996549 -23.15438839635146 -103.48633047587576 10 -73.9188074827684 63 Q-62.83098636035314 69 -63.570174435180824 55 C-85.00662860518365 21 -22.99696232797239 -10.583920762714083 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C7.710723493845242 -41.705168682881194 32.07660973439621 -23 22.91186409599729 30 Q19.475084481597698 36 19.70420312255767 22 C26.348643710396882 -12 6.168578795076193 -30.680599406454622 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C17.37452481669007 -19.58297595143498 43.08882154539137 -135 30.777729675279552 -82 Q26.16107022398762 -76 26.468847520740415 -90 C35.39438912657148 -124 13.899619853352057 -6.714890614054566 0 0Z" fill="url(#petal)"/>
+<path d="M0 0 C-33.33445431453047 -33.6577274532266 -101.33674111617262 10 -72.38338651155188 63 Q-61.52587853481909 69 -62.249712399934616 55 C-83.24089448828465 21 -26.66756345162438 -21.962538074328815 0 0Z" fill="url(#petal)"/></g><g fill="#f4ebdc"><text x="55" y="54" font-family="Arial,sans-serif" font-size="17" letter-spacing="4" fill="#ff8191">THE PROOF LAB</text><text x="50" y="172" font-family="Georgia,serif" font-size="88" letter-spacing="-4">Suhaib Iqbal</text><text x="56" y="228" font-family="Arial,sans-serif" font-size="28">AI &amp; backend engineering</text></g><path d="M56 267h46" stroke="#ec5069" stroke-width="3"/><text x="117" y="273" font-family="Arial,sans-serif" font-size="17" fill="#d6c5be">AI Tutor   ·   SmartClaimAI   ·   ResuTruth</text></svg>
