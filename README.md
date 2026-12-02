@@ -1,38 +1,26 @@
-<div align="center">
+[![The Proof Lab — Mohammed Suhaib Iqbal, applied AI and backend engineering](assets/profile-banner.svg)](https://suhaib-proof-lab.vercel.app/)
 
-![Suhaib Iqbal — AI, learning, and computer vision](assets/profile-banner.svg)
+I’m Suhaib, a final-year Computer Science student specializing in AI and machine learning at SR University. I build Python backends for applications that work with documents, voice, and structured data.
 
-**Building practical AI applications while strengthening the fundamentals.**
-
-[🌐 Visit my portfolio](https://suhaib-proof-lab.vercel.app) · [Explore projects](#selected-projects) · [Learning portfolio](#learning-portfolio) · [Repositories](https://github.com/SuhaibIqbal12?tab=repositories)
-
-</div>
-
-## About me
-
-I'm **Suhaib Iqbal**, a CSE student specializing in AI & ML. My projects explore AI-assisted learning, computer vision, and web applications. I also practice Python problem solving and document my coursework here.
-
-I care about understanding how a system works, writing clearer code, and turning experiments into useful applications.
+[Explore my portfolio](https://suhaib-proof-lab.vercel.app/) · [LinkedIn](https://linkedin.com/in/mohammed-suhaib-iqbal-9b457138b) · [Email me](mailto:suhaibiqbal961@gmail.com)
 
 ## Selected projects
 
-| Project | What it explores | Core technologies |
-| --- | --- | --- |
-| [AI Tutor Platform](https://github.com/SuhaibIqbal12/ai-tutor-platform) | AI-assisted tutoring, coding practice, quizzes, study planning, and document-based learning | TypeScript, Next.js, Express, Prisma, PostgreSQL |
-| [SmartClaimAI — Insurance AI Agent](https://github.com/SuhaibIqbal12/SmartClaimAI) | Voice and camera-assisted claim intake, mock policy checks, incident sketches, and downloadable claim packets | Python, FastAPI, Google ADK, Gemini, WebSockets |
-| [ResuTruth](https://github.com/SuhaibIqbal12/ResuTruth) | Evidence-grounded resume analysis, job-description matching, recruiter view, and three feedback tones | Next.js, TypeScript, FastAPI, Supabase, Groq |
+| Project | What I built |
+| --- | --- |
+| [AI Tutor](https://ai-tutor-workspace.vercel.app/dashboard) | A study assistant that retrieves passages from uploaded material and uses them to answer questions with Gemini. |
+| [SmartClaimAI](https://suhaib-proof-lab.vercel.app/#work) | A voice and camera assistant for insurance claim intake. FastAPI and WebSockets connect the browser to Gemini Live, and Pydantic checks which incident details still need to be collected. |
+| [ResuTruth](https://resutruth.vercel.app/) | A résumé reviewer that ties each finding to a specific passage and lets readers switch between Constructive, Brutal, and Nuclear feedback. [Source code](https://github.com/SuhaibIqbal12/ResuTruth) |
 
-These are development projects. Each repository documents its setup, current behavior, and limitations. SmartClaimAI uses mock policy records, and ResuTruth is a release candidate rather than a production-ready service.
+## Internship
+
+**AI & Data Engineering Intern · JIAM IT Solutions**  
+At [Flexify Learning](https://flexifylearning.com/), I worked on FastAPI endpoints and PostgreSQL queries for school operations. For the student fee summary, I joined invoice and payment records so staff could see what each student owed, paid, and still had outstanding.
 
 ## Tools I work with
 
-| Area | Tools |
-| --- | --- |
-| Programming | Python, TypeScript, JavaScript |
-| Web applications | Next.js, React, Express, FastAPI |
-| AI and vision | Gemini integrations, OpenCV, MediaPipe, YOLO |
-| Data | PostgreSQL, Prisma, MongoDB |
-| Development | Git, GitHub, VS Code, Jupyter |
+- **Backend and data** — Python, FastAPI, SQLAlchemy, PostgreSQL, pgvector, Pydantic, WebSockets
+- **Applied AI** — Gemini, Google ADK, retrieval-augmented generation, LangChain, LangGraph
 
 ## Learning portfolio
 
@@ -41,14 +29,3 @@ These are development projects. Each repository documents its setup, current beh
 - **[Generative AI · 2025](https://github.com/SuhaibIqbal12/Generative-AI-2025)** — Weekly notebook exercises.
 - **[AI-assisted coding](https://github.com/SuhaibIqbal12/AI_Assisted_Coding_2303A52168)** — PDF lab submissions.
 - **[DevOps · 2026](https://github.com/SuhaibIqbal12/DevOps_2026)** — Dated lab archives.
-
-## Current focus
-
-- Building and refining AI learning applications.
-- Exploring webcam computer vision and interactive AR.
-- Improving Python, data structures, and algorithmic reasoning.
-- Making project documentation easier to follow and reproduce.
-
----
-
-<sub>Browse the pinned repositories below for a starting point. For questions about a public project, open an issue in its repository.</sub>
